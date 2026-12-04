@@ -100,9 +100,20 @@ function TicketAction({ show }: { show: Show }) {
 
   if (show.status === 'sold_out') {
     return (
-      <StatusTag dot="bg-ash" className="text-ash line-through decoration-accent decoration-2">
-        Agotado
-      </StatusTag>
+      <>
+        <StatusTag dot="bg-ash" className="text-ash line-through decoration-accent decoration-2">
+          Sold Out
+        </StatusTag>
+        {show.infoUrl && (
+          <ExternalLink
+            href={show.infoUrl}
+            className={buttonGhost}
+            aria-label={`Más info sobre ${venueLabel}`}
+          >
+            Más info <ArrowUpRight size={16} strokeWidth={2.25} aria-hidden="true" />
+          </ExternalLink>
+        )}
+      </>
     )
   }
 

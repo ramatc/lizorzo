@@ -8,7 +8,7 @@
  *    (no se convierte a UTC, el día que escribas es el día que se muestra).
  * 4. Elegí el `status`:
  *    - 'available'   → entradas a la venta (si hay `ticketUrl` se muestra el botón ENTRADAS)
- *    - 'sold_out'    → agotado
+ *    - 'sold_out'    → sold out
  *    - 'coming_soon' → entradas próximamente
  *    - 'free'        → entrada libre y gratuita
  *    Si las entradas no se venden online, usá `ticketInfo` (precio / modo de pago)
