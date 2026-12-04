@@ -47,6 +47,7 @@ import quePinta from '../assets/releases/que-pinta.webp'
 import puedo from '../assets/releases/puedo.webp'
 import razon from '../assets/releases/razon.webp'
 import roma from '../assets/releases/roma.webp'
+import vacaSagrada from '../assets/releases/vaca-sagrada.webp'
 import sinopsisDeluxe from '../assets/releases/sinopsis-deluxe.webp'
 import sinopsis from '../assets/releases/sinopsis.webp'
 import sydneySweeney from '../assets/releases/sydney-sweeney.webp'
@@ -83,6 +84,14 @@ export type Release = {
 const spotifyAlbum = (id: string) => `https://open.spotify.com/album/${id}`
 
 export const releases: Release[] = [
+  {
+    id: 'vaca-sagrada',
+    title: 'Vaca Sagrada',
+    type: 'single',
+    releaseDate: '2026-12-04',
+    artwork: vacaSagrada,
+    spotifyUrl: spotifyAlbum('1tAJm9FYJl9gPKOyHCoeSp'),
+  },
   {
     id: 'puedo',
     title: 'Puedo',
