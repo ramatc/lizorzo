@@ -59,7 +59,7 @@ export const shows: Show[] = [
     ticketInfo: 'General $200 · M&G $400 MXN · Boletos en Boletia',
     infoUrl: 'https://www.instagram.com/p/DesjoIDnWyJ/',
     locationUrl: mapsSearch('Andrés Balvanera 30, Centro, Querétaro, Qro., México'),
-    status: 'available',
+    status: 'sold_out',
   },
   {
     // Fuente: bio de Instagram + flyer de Nómada ("SAB 30 ENE"). Año 2027 confirmado.
@@ -74,6 +74,6 @@ export const shows: Show[] = [
     ticketInfo: 'General $200 · M&G $400 MXN · Boletos en Boletia',
     infoUrl: 'https://www.instagram.com/p/DeiOCpjHZmv/',
     locationUrl: mapsSearch('Depto MX, Ciudad Nezahualcóyotl, Estado de México'),
-    status: 'available',
+    status: 'sold_out',
   },
 ]
