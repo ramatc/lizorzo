@@ -76,4 +76,19 @@ export const shows: Show[] = [
     locationUrl: mapsSearch('Depto MX, Ciudad Nezahualcóyotl, Estado de México'),
     status: 'sold_out',
   },
+  {
+    // Fuente: flyer de Nómada ("SAB 6 FEB"). Año 2027 confirmado en el posteo.
+    id: '2027-02-06-rebel-rebel-cdmx',
+    date: '2027-02-06',
+    city: 'Ciudad de México',
+    country: 'México',
+    countryCode: 'MX',
+    venue: 'Rebel Rebel',
+    title: 'Pacifiko K · Lizorzo invitado especial',
+    time: '20:00',
+    ticketInfo: 'General $350 · M&G $430 MXN · Boletos en Boletia',
+    infoUrl: 'https://www.instagram.com/p/Dg0znZKk35Y/',
+    locationUrl: mapsSearch('Oxford 11, Juárez, Cuauhtémoc, CDMX, México'),
+    status: 'available',
+  },
 ]
