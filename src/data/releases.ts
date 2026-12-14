@@ -47,6 +47,7 @@ import quePinta from '../assets/releases/que-pinta.webp'
 import puedo from '../assets/releases/puedo.webp'
 import razon from '../assets/releases/razon.webp'
 import roma from '../assets/releases/roma.webp'
+import apagarme from '../assets/releases/apagarme.webp'
 import vacaSagrada from '../assets/releases/vaca-sagrada.webp'
 import sinopsisDeluxe from '../assets/releases/sinopsis-deluxe.webp'
 import sinopsis from '../assets/releases/sinopsis.webp'
@@ -84,6 +85,14 @@ export type Release = {
 const spotifyAlbum = (id: string) => `https://open.spotify.com/album/${id}`
 
 export const releases: Release[] = [
+  {
+    id: 'apagarme-es-mas-facil-apagar-el-sol',
+    title: '¿Apagarme? Es Mas Facil Apagar el Sol',
+    type: 'single',
+    releaseDate: '2026-12-11',
+    artwork: apagarme,
+    spotifyUrl: spotifyAlbum('5ehSyyDed19dfg7iNJxnAZ'),
+  },
   {
     id: 'vaca-sagrada',
     title: 'Vaca Sagrada',
