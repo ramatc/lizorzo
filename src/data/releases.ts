@@ -77,10 +77,15 @@ export type Release = {
   releaseDate: string
   artwork: string
   tracks?: number
+  /** Guest artists credited on the release */
+  featuring?: string[]
   spotifyUrl?: string
   youtubeUrl?: string
   otherLinks?: ReleaseLink[]
 }
+
+export const formatFeaturing = (artists?: string[]) =>
+  artists?.length ? `con ${new Intl.ListFormat('es', { type: 'conjunction' }).format(artists)}` : null
 
 const spotifyAlbum = (id: string) => `https://open.spotify.com/album/${id}`
 
@@ -91,6 +96,7 @@ export const releases: Release[] = [
     type: 'single',
     releaseDate: '2026-12-11',
     artwork: apagarme,
+    featuring: ['Biggie Pain', 'THAGO'],
     spotifyUrl: spotifyAlbum('5ehSyyDed19dfg7iNJxnAZ'),
   },
   {

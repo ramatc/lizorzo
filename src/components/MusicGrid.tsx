@@ -1,7 +1,7 @@
 import { ArrowUpRight, Plus } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { spotifyUrl } from '../data/artist'
-import { releaseTypeLabel, type Release } from '../data/releases'
+import { formatFeaturing, releaseTypeLabel, type Release } from '../data/releases'
 import { parseISODate } from '../lib/dates'
 import { button, buttonGhost } from './button'
 import { ExternalLink } from './ExternalLink'
@@ -139,6 +139,9 @@ function ReleaseTile({ release }: { release: Release }) {
           <h3 className="text-title font-bold text-balance uppercase transition-colors group-hover:text-accent">
             {release.title}
           </h3>
+          {release.featuring?.length ? (
+            <p className="label mt-1 text-ash">{formatFeaturing(release.featuring)}</p>
+          ) : null}
           <p className="label mt-2 text-ash">
             {releaseTypeLabel[release.type]} · {year}
           </p>

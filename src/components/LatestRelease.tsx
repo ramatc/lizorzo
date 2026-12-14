@@ -1,4 +1,4 @@
-import { releaseTypeLabel, type Release } from '../data/releases'
+import { formatFeaturing, releaseTypeLabel, type Release } from '../data/releases'
 import { formatReleaseDate } from '../lib/dates'
 import { ExternalLink } from './ExternalLink'
 import { ReleaseLinks, releaseUrl } from './ReleaseLinks'
@@ -57,6 +57,9 @@ export function LatestRelease({ release }: { release?: Release }) {
             <h3 className="mt-4 font-display text-display-lg text-balance uppercase">
               {release.title}
             </h3>
+            {release.featuring?.length ? (
+              <p className="label mt-3 text-ash">{formatFeaturing(release.featuring)}</p>
+            ) : null}
             <p className="mt-6 flex items-baseline gap-3 border-t border-bone/15 pt-4">
               <span className="label text-ash">Salió el</span>
               <time dateTime={release.releaseDate} className="font-mono text-base font-medium tracking-[0.04em] text-bone uppercase tabular-nums">
