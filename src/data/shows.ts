@@ -91,4 +91,19 @@ export const shows: Show[] = [
     locationUrl: mapsSearch('Oxford 11, Juárez, Cuauhtémoc, CDMX, México'),
     status: 'available',
   },
+  {
+    // Fuente: flyer de Nómada ("FEB 13 · 8 PM"). Año 2027 confirmado en el posteo.
+    id: '2027-02-13-casa-umbral-puebla',
+    date: '2027-02-13',
+    city: 'Puebla',
+    country: 'México',
+    countryCode: 'MX',
+    venue: 'Casa Umbral',
+    title: 'Mugshot · SIE7E Tour · Lizorzo invitado',
+    time: '20:00',
+    ticketInfo: 'General $200 · M&G $400 MXN · Boletos en Boletia',
+    infoUrl: 'https://www.instagram.com/p/DhEdbWfARHv/',
+    locationUrl: mapsSearch('Calle 3 Sur 508, Centro, Puebla, México'),
+    status: 'available',
+  },
 ]
