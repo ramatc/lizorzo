@@ -48,6 +48,7 @@ import puedo from '../assets/releases/puedo.webp'
 import razon from '../assets/releases/razon.webp'
 import roma from '../assets/releases/roma.webp'
 import apagarme from '../assets/releases/apagarme.webp'
+import lasCosas from '../assets/releases/las-cosas-que-pasan-en-el-medio.webp'
 import vacaSagrada from '../assets/releases/vaca-sagrada.webp'
 import sinopsisDeluxe from '../assets/releases/sinopsis-deluxe.webp'
 import sinopsis from '../assets/releases/sinopsis.webp'
@@ -90,6 +91,16 @@ export const formatFeaturing = (artists?: string[]) =>
 const spotifyAlbum = (id: string) => `https://open.spotify.com/album/${id}`
 
 export const releases: Release[] = [
+  {
+    id: 'las-cosas-que-pasan-en-el-medio',
+    title: 'Las Cosas Que Pasan en el Medio',
+    type: 'ep',
+    releaseDate: '2026-12-18',
+    artwork: lasCosas,
+    tracks: 5,
+    featuring: ['Biggie Pain'],
+    spotifyUrl: spotifyAlbum('6rb6yd31siBxTTnKfU3d3K'),
+  },
   {
     id: 'apagarme-es-mas-facil-apagar-el-sol',
     title: '¿Apagarme? Es Mas Facil Apagar el Sol',
